@@ -1,0 +1,27 @@
+/* Dark Mode */
+:root[data-theme="dark"] {
+  --bs-body-bg: #111;
+  --bs-body-color: #eee;
+  --bs-card-bg: #222;
+  --bs-card-color: #eee;
+}
+
+/* حركة عند التمرير */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.6s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* تقليل الحركة */
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+}

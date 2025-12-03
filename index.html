@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layan • Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ملف التنسيقات الخاص -->
+  <link rel="stylesheet" href="Layan.css">
+</head>
+<body>
+  <!-- رأس الموقع -->
+  <header class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#">Layan</a>
+      <button class="btn btn-outline-dark theme-toggle ms-auto">🌙</button>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <nav class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- صفحة رئيسية -->
+  <section class="hero text-center py-5 bg-primary text-white">
+    <div class="container">
+      <h1 class="display-4">Welcome to My Portfolio</h1>
+      <p class="lead">Crafting responsive and accessible web experiences.</p>
+      <a class="btn btn-light btn-lg" href="#work">View my work</a>
+    </div>
+  </section>
+
+  <!-- قسم المشاريع -->
+  <main id="work" class="container py-5">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card reveal h-100">
+          <div class="card-body">
+            <h5 class="card-title">Project 1</h5>
+            <p class="card-text">Responsive gallery with accessibility features.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card reveal h-100">
+          <div class="card-body">
+            <h5 class="card-title">Project 2</h5>
+            <p class="card-text">Dark Mode toggle with JavaScript.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card reveal h-100">
+          <div class="card-body">
+            <h5 class="card-title">Project 3</h5>
+            <p class="card-text">Reduced motion animations for accessibility.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- قسم التعريف -->
+  <section id="about" class="container py-5">
+    <h2>About Me</h2>
+    <p>I am Layan, an IT student passionate about web development and accessibility.</p>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="bg-light text-center py-3">
+    <small>© 2025 Layan. Built with Bootstrap, HTML, CSS, and JavaScript.</small>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- ملف الجافاسكربت الخاص -->
+  <script src="portfolio.js"></script>
+</body>
+</html>
